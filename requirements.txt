@@ -1,0 +1,18 @@
+# 「耳朵」的依赖说明
+#
+# 必需（系统工具，不在 pip 里）：
+#   ffmpeg / ffprobe / yt-dlp
+#   把它们放进同一个目录，然后在插件配置里填 tools_dir
+#
+# 必需（Python）：
+#   无需额外包——转写走 HTTP，只用标准库
+#
+# 音乐分析（可选，music=True 时需要）：
+numpy
+soundfile
+librosa
+#
+# 人声分离（可选，music=True 且想分离人声时需要）：
+# CPU 版 torch 约 2.5 GB，装之前先想清楚
+# torch
+# demucs
