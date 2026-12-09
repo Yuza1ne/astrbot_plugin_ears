@@ -1,0 +1,14 @@
+name: astrbot_plugin_ears
+display_name: 耳朵
+short_desc: 把视频或音频里的说话转成文字，长音频自动切段。
+desc: >-
+  用 ffmpeg 抽音轨、转 16k 单声道，切成 110 秒一段，再逐段交给
+  DeepSeek ASR（/v1/tools/asr）转写，最后拼成带时间轴的文本。
+  解决「眼睛能看画面、但听不见声音」的问题。
+version: 0.1.0
+author: Yuzaine
+astrbot_version: ">=4.0.0"
+tags:
+  - 语音
+  - 转录
+  - 音频
