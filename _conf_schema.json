@@ -1,0 +1,13 @@
+{
+  "api_key": {
+    "type": "string",
+    "description": "DeepSeek API Key（用于 /v1/tools/asr 语音识别）",
+    "default": "",
+    "hint": "按音频时长计费，0.39 元/小时（限时五折）。留空则调用时需手动传。"
+  },
+  "tools_dir": {
+    "type": "string",
+    "description": "ffmpeg / ffprobe / yt-dlp 所在目录",
+    "default": "C:\\Users\\FattyFish\\Desktop\\Yuzaine\\tools"
+  }
+}
